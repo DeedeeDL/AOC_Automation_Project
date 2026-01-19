@@ -19,5 +19,5 @@ test('Link email este clickable', async ({ page }) => {
   const helping = new HelpingPage(page);
   await helping.gotoHelpingPage();
   await helping.clickEmail();
-  await expect(helping.emailLink).toHaveAttribute('href', 'mailto:contact@site.ro');
+  await expect(helping.emailLink).toHaveAttribute('href', 'mailto: aocpeviitor@gmail.com');
 });
